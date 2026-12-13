@@ -183,8 +183,10 @@ developer:
 
 ### 🐍 CONTRIBUTION SNAKE
 
-<img width="100%" src="https://raw.githubusercontent.com/Ahmedvai10/Ahmedvai10/output/github-contribution-grid-snake-dark.svg"/>
+<!-- Snake Game Repo View -->
 
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
 ---
